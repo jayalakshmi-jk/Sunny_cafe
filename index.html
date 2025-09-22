@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Cafe </title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <form method="post" style="background-color:rgb(158, 55, 7);">
+    <center>
+    <h1 style="font-style: italic;color: #f8f5f5;">Sunny Cafe &#x2615;</h1></center>
+    <ul>
+    <li><a class="active" href="#Home">Home</a></li>
+    <li><a href="#Menu">Menu</a></li>
+    <li><a href="#Prices">Prices</a></li>
+    <li><a href="#Order">Order</a></li>
+     <li><a href="#Vedio">Vedio</a></li>
+    </ul>
+    </form>
+     <center>
+    <h3 style="color: rgb(190, 173, 152); text-shadow: 3px 4px 5px black;">Welcome to the coziest cafe in Town</h3>
+    <b><p style="color: rgb(209, 114, 26);">Freshly brewed coffee & homemade desserts made with</p></b>
+    </center>
+    <section>
+            <center>
+                <b><h1>Menu</h1></b>
+                <img src="tea.jpeg" alt="loading" style="width:200px;height:200px;" class="img">
+                <img src="tea1.jpg" alt="loading" style="width:200px;height:200px;" class="img">
+                <img src="cappuccino.jpeg" alt="loading" style="width:200px;height:200px;" class="img">
+                <img src="latte.jpeg" alt="loading" style="width:200px;height:200px;" class="img">
+                <img src="cake.jpeg" alt="loading" style="width:200px;height:200px;" class="img">
+            </center>
+
+        </section>
+    <br>
+    <!-- Prices table -->
+    <div id="Prices">
+   <center>
+    <b><h1>Prices</h1></b>
+    <table border="1" style="text-align: center; border-collapse: collapse;padding: 50px">
+    <tr><th  style="width: 600px;background-color: rgb(168, 89, 24);" >Items</th>
+        <th style="width: 300px;background-color: rgb(168, 89, 24);">Prices</th></tr>
+    <tr style="background-color: rgb(238, 182, 113);" ><td>Tea</td><td>$6</td></tr>
+    <tr style="background-color: rgb(168, 89, 24);"><td>Cake</td><td>$9</td></tr>
+    <tr style="background-color: rgb(238, 182, 113);"><td>Latte</td><td>$4</td></tr>
+    <tr style="background-color: rgb(168, 89, 24);"><td>Cappuccino</td><td>$7</td></tr>
+    <tr style="background-color: rgb(238, 182, 113);"><td>Sandwich</td><td>$8</td></tr>
+   </table></div><br>
+   </center>
+   <!-- Order details -->
+   <center>
+   <div id="Order" style="background-color: rgb(241, 225, 191);">
+    <b><h1>Order</h1></b>
+    <fieldset style="width: 100px;height: 120px;">
+        <legend>Personal Info</legend>
+        <label for="" style="margin-top: 15px;margin-right: 300px;">Name:</label><br>
+        <input type="text" placeholder="Enter Your Name" style="margin-top: 5px; margin-bottom: 5px;margin-right:160px;width: 93%;"><br>
+        <label for="" style="margin-top: 15px;margin-right:300px;">Email:</label><br>
+        <input type="email" placeholder="Enter Your Email" style="margin-top: 5px;margin-bottom: 10px;margin-right:160px;width: 93%;"><br>
+    
+    </fieldset>
+
+    
+    <fieldset style="width: 350px;height: 385px;">
+        <legend>Other Details</legend>
+       <b> <label for="" style="margin-top: 15px;margin-right: 250px; ">Choose Drink:</label></b>
+        <input type="radio" id="rd1" name="form1" value="Coffee" >
+
+        <label for="rd1" style="margin-top: 15px;margin-right: 271px;">Coffee</label><br>
+        <input type="radio" id="rd2" name="form1" value="Tea">
+
+        <label for="rd2" style="margin-top: 15px;margin-right: 292px;display: inline;">Tea</label><br>
+       <b> <label for="" style="margin-top: 15px;margin-right: 286px;">Add-ons:</label></b><br>
+
+        <input type="checkbox" id="cb1" name="form1" value="Sugar" >
+        <label for="cb1" style="margin-top: 15px;margin-right: 281px;">Sugar</label><br>
+
+        <input type="checkbox" id="cb2" name="form1" value="Salt" >
+        <label for="cb2" style="margin-top: 15px;margin-right: 292px;">Salt</label><br>
+        <b><label for="" style="margin-top: 15px;margin-right: 260px;">Pickup-Time</label></b><br>
+        <input type="time" id="t1" name="form1" style="margin-right: 255px;width: 93%;">
+        <b><label for="dropdown" style="margin-top: 15px;margin-right: 234px;">Delivery Options</label></b><br>
+        <select name="dropdown" id="dropdown" style="margin-right: 227px;width: 94%;">
+            <option value="Pickup">Pickup</option>
+            <option value="Home Delivery">Home Delivery</option>
+        </select>
+        <b><label for="m1" style="margin-top: 15px;margin-right: 310px;">Notes</label></b><br>
+        <textarea id="m1" style="width: 325px;height: 66px;margin-right: 18px;"></textarea>
+        <button type="button" style="margin-top: 15px;margin-bottom: 10px;margin-left: -256px;color: rgb(247, 244, 244);" >Submit Order</button><br>
+    </fieldset>
+       
+   </div>
+   </center>
+   <!-- vedio   -->
+   <center>
+   <div style="background-color: rgb(215, 253, 242);" id="Vedio">
+    <b><h1>Vedio</h1></b>
+    <h1>How our Coffee is made!</h1>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/bXxRERf2R9Y?si=WiqcDTy_eoXRU41S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <footer><p style="background-color: brown; height: 30px;align-content: center;">&copy;2025 Sunny Cafe. All Rights Reserved</p>   
+</div></footer>
+   </center>
+</body>
+</html>
